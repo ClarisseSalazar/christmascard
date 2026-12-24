@@ -29,8 +29,8 @@ const css = `
 `;
 
 export default function App({
-  photo = "/IMG_2021.jpeg",
-  music = "/download.mp3",
+  photo = import.meta.env.BASE_URL + "/IMG_2021.jpeg",
+  music = import.meta.env.BASE_URL + "/download.mp3",
   greeting = "Merry Christmas",
   message = "merry christmas pretty!! who would have thought i’d be celebrating christmas with you this year\ngrabe, what a december plot twist HAHAHA\n i hope your christmas is filled with light, warmth, and happiness\nwishing you nothing but good things this christmas and always",
   from = "i miss you from japan",
