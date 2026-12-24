@@ -29,11 +29,11 @@ const css = `
 `;
 
 export default function App({
-  photo = "",
-  music = "",
+  photo = "/IMG_2021.jpeg",
+  music = "/download.mp3",
   greeting = "Merry Christmas",
-  message = "Wishing you a warm and joyful season,\nfull of laughter, good food\nand the people you love.",
-  from = "With love",
+  message = "merry christmas pretty!! who would have thought i’d be celebrating christmas with you this year\ngrabe, what a december plot twist HAHAHA\n i hope your christmas is filled with light, warmth, and happiness\nwishing you nothing but good things this christmas and always",
+  from = "i miss you from japan",
 }) {
   const [open, setOpen] = useState(false);
   const audio = useRef(null);
